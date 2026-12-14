@@ -1,0 +1,12 @@
+PRESSEL IT — RITMO QUOTIDIANO
+
+1. Extraia o ZIP. Edite config.js e informe o link real da VSL no campo vslUrl.
+2. Preencha e revise as três páginas legais (contatti.html, termini.html e privacy.html)
+   com os dados reais do seu negócio, hospedagem e operações.
+3. Envie index.html, config.js, páginas legais e a pasta assets para a hospedagem.
+4. Teste todos os 6 acessos à VSL, a versão mobile e as páginas legais.
+5. Verifique a correspondência da VSL com o tema e as informações da página.
+
+Página estática, sem dependências, sem PHP, sem rastreadores incluídos.
+Fotos ilustrativas originais, geradas por IA, otimizadas em WebP.
+A página não faz promessa de eficácia do mel ou do sal nem garante aprovação de anúncios.
